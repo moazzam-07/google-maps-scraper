@@ -5,7 +5,7 @@
 ![Example GIF](img/example.gif)
 
 ---
-
+---
 ## Why Use This Scraper?
 
 | | |
