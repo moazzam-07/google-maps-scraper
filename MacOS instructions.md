@@ -31,7 +31,7 @@ After installing Go, verify it:
 Open your terminal and clone the repository:
 
 ```
-git clone https://github.com/gosom/google-maps-scraper.git
+git clone https://github.com/moazzam-07/google-maps-scraper.git
 cd google-maps-scraper
 ```
 
@@ -131,4 +131,4 @@ hdiutil create -volname "GoogleMapsScraper" -srcfolder ~/dmg-tmp/GoogleMapsScrap
 ```
 You’ll now have a file named GoogleMapsScraper.dmg in the current folder.
 
-An example of the built .app can be seen here: https://github.com/melogabriel/google-maps-scraper/releases/tag/v1.0.0
+An example of the built .app can be seen in the releases section of this repository.
